@@ -1,0 +1,76 @@
+video {
+  min-height: 100vh;
+  min-width: 100vw;
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+}
+body {
+  margin: 0;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-areas:
+    "Title Title Title Title"
+    "NemoP nemoT nemoT nemoT"
+    "DoryT DoryT DoryT DoryP"
+    "TedP TedT TedT TedT"
+    "SquirtT SquirtT SquirtT SquirtP";
+}
+.vthumb {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+.main {
+  position: relative;
+  z-index: 100;
+}
+.Nemot {
+  display: flex;
+  font-size: 25px;
+  color: rgb(213, 245, 255);
+  grid-area: nemoT;
+}
+
+.Doryt {
+  display: flex;
+  grid-area: DoryT;
+  font-size: 25px;
+  color: rgb(213, 245, 255);
+}
+.SquirtT {
+  display: flex;
+  grid-area: SquirtT;
+  font-size: 25px;
+  color: rgb(213, 245, 255);
+}
+.TedT {
+  display: flex;
+  grid-area: TedT;
+  font-size: 25px;
+  color: rgb(213, 245, 255);
+}
+.SquirtP {
+  grid-area: SquirtP;
+  width: 100%;
+  height: auto;
+}
+img {
+  width: 100%;
+  height: auto;
+}
+.Title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+  color: rgb(208, 138, 255);
+}
